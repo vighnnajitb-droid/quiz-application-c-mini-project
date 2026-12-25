@@ -1,0 +1,30 @@
+Which header file declares printf()?
+stdlib.h
+stdio.h
+string.h
+math.h
+B
+What is the index of the first element of a C array?
+0
+1
+-1
+It depends on the size
+A
+Which character marks the end of a string in C?
+\n
+\t
+\0
+EOF
+C
+Which keyword is used to define a structure?
+class
+record
+union
+struct
+D
+Which function is used to open a file?
+open_file()
+fopen()
+fileopen()
+fstart()
+B

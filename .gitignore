@@ -1,0 +1,15 @@
+# Compiled programs and object files
+*.exe
+*.out
+*.o
+*.obj
+quiz
+
+# Editor and system files
+.vscode/
+*.layout
+*.depend
+bin/
+obj/
+.DS_Store
+Thumbs.db
